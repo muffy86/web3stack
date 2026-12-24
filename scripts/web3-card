@@ -1,0 +1,10 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Short plain-English reminder card. Runs automatically on new shells.
+echo ""
+echo "  WEB3 STACK — type: web3"
+echo "    web3          this card + live status"
+echo "    web3-status   full health check of all chains"
+echo "    forge test    run the contract tests   (in ~/web3stack/contracts)"
+echo "    anvil         start the local chain    (open a second terminal)"
+echo "    ~/web3stack/README.md   full manual; written by me, not guessed"
+echo ""

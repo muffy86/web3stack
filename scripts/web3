@@ -1,0 +1,4 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# `web3` — the only command you need to remember.
+"$HOME/bin/web3-card"
+"$HOME/bin/web3-status"
