@@ -13,7 +13,7 @@ That prints the card and checks that every piece of the stack is alive.
 
 - `forge`, `cast`, `anvil`, `chisel` — smart-contract tools (Foundry 1.11.0)
 - `sui` — Sui CLI 1.86.1
-- `solana` — being built from source (no aarch64 release exists)
+- `solana` + `solana-keygen` — Solana CLI 4.5.2, built from source (no aarch64 release exists)
 - `~/web3stack/` — the project: contracts, tests, scripts, app
 - `~/web3stack/app` — viem, wagmi, @solana/web3.js, @mysten/sui
 - GitHub: https://github.com/muffy86/web3stack (everything is saved there)

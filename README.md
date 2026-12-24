@@ -40,11 +40,13 @@ expired and has been commented out; gh auth handles Git now).
 - Sui testnet chain id via @mysten/sui/grpc: ok
 - Sui CLI 1.86.1 (aarch64 prebuilt) running in Debian proot
 
-## Known gap
+## Solana (built from source)
 
-Solana CLI (agave) has no aarch64 Linux binary — installer 404s on arm64.
-Building v4.5.2 from source in /root/agave inside the Debian proot; log at
-/root/agave-build.log inside the proot. Anchor CLI is x64-only as well.
+Agave publishes no aarch64 Linux binary, so v4.5.2 was compiled in the Debian
+proot at /root/agave. Installed to /root/.local/bin: solana, solana-keygen
+(+ test-validator building). CLI set to devnet, keypair at
+/root/.config/solana/id.json. Wrappers: ~/bin/solana, ~/bin/solana-keygen.
+Anchor CLI is x64-only; not installed.
 
 ## Notes
 
