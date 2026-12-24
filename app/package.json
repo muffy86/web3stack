@@ -1,0 +1,17 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@mysten/sui": "^3.2.0",
+    "@solana/web3.js": "^3.2.1",
+    "viem": "^2.58.15",
+    "wagmi": "^3.7.12"
+  }
+}
